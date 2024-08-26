@@ -81,13 +81,13 @@ Welcome to the seven-11 wiki!
 
 <table>
    <tr>
-    <td align="center"><b><a href=""> 박윤선</a></b></td>
+    <td align="center"><b><a href="https://github.com/YSP97"> 박윤선</a></b></td>
     <td align="center"><b><a href="https://github.com/dabini99"> 김다빈</a></b></td>
     <td align="center"><b><a href=""> 이아영</a></b></td>
     <td align="center"><b><a href=""> 장민혁</a></b></td>
   </tr>
   <tr>
-    <td align="center"><a href=""><img src="" width="150px" /></a></td>
+    <td align="center"><a href="https://github.com/YSP97"><img src="" width="150px" /></a></td>
     <td align="center"><a href="https://github.com/dabini99"><img src="https://avatars.githubusercontent.com/u/150096256?v=4" width="150px" /></a></td>
     <td align="center"><a href=""><img src="" width="150px" /></a></td>
     <td align="center"><a href=""><img src="" width="150px" /></a></td>
