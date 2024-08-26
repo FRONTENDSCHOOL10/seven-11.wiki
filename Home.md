@@ -87,7 +87,7 @@ Welcome to the seven-11 wiki!
     <td align="center"><b><a href=""> 장민혁</a></b></td>
   </tr>
   <tr>
-    <td align="center"><a href="https://github.com/YSP97"><img src="" width="150px" /></a></td>
+    <td align="center"><a href="https://github.com/YSP97"><img src="https://github.com/user-attachments/assets/89e98e00-9c7b-4f1a-a587-1251d144a33e" width="150px" /></a></td>
     <td align="center"><a href="https://github.com/dabini99"><img src="https://avatars.githubusercontent.com/u/150096256?v=4" width="150px" /></a></td>
     <td align="center"><a href=""><img src="" width="150px" /></a></td>
     <td align="center"><a href=""><img src="" width="150px" /></a></td>
