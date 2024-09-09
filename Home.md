@@ -110,7 +110,7 @@ Welcome to the seven-11 wiki!
 | 일 | 월 | 화 | 수 | 목 | 금 | 토 |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | 25 | [26](https://github.com/FRONTENDSCHOOL10/seven-11/wiki/24-08-26-%ED%9A%8C%EC%9D%98%EB%A1%9D) | [27](https://github.com/FRONTENDSCHOOL10/seven-11/wiki/24-08-27-%ED%9A%8C%EC%9D%98%EB%A1%9D) | [28](https://github.com/FRONTENDSCHOOL10/seven-11/wiki/24-08-28-%ED%9A%8C%EC%9D%98%EB%A1%9D) | [29](https://github.com/FRONTENDSCHOOL10/seven-11/wiki/24-08-29) | [30](https://github.com/FRONTENDSCHOOL10/seven-11/wiki/24-08-30-%ED%9A%8C%EC%9D%98%EB%A1%9D) | 31 |
-| 1 | [2](https://github.com/FRONTENDSCHOOL10/seven-11/wiki/24-09-02-%ED%9A%8C%EC%9D%98%EB%A1%9D) | [3](https://github.com/FRONTENDSCHOOL10/seven-11/wiki/24-09-03-%ED%9A%8C%EC%9D%98%EB%A1%9D) | [4](https://github.com/FRONTENDSCHOOL10/seven-11/wiki/24-09-04-%ED%9A%8C%EC%9D%98%EB%A1%9D) | 5 | 6 | 7 |
+| 1 | [2](https://github.com/FRONTENDSCHOOL10/seven-11/wiki/24-09-02-%ED%9A%8C%EC%9D%98%EB%A1%9D) | [3](https://github.com/FRONTENDSCHOOL10/seven-11/wiki/24-09-03-%ED%9A%8C%EC%9D%98%EB%A1%9D) | [4](https://github.com/FRONTENDSCHOOL10/seven-11/wiki/24-09-04-%ED%9A%8C%EC%9D%98%EB%A1%9D) | [5](https://github.com/FRONTENDSCHOOL10/seven-11/wiki/24-09-05-%ED%9A%8C%EC%9D%98%EB%A1%9D) | 6 | 7 |
 | 8 | [9](https://github.com/FRONTENDSCHOOL10/seven-11/wiki/24-09-09-%ED%9A%8C%EC%9D%98%EB%A1%9D) | 10 | 11 | 12 | 13 | 14 |
 | 15 | 16 | 17 | 18 | 19 | 20 | 21 |
 | 22 | 23 | 24 | 25 | | | |
