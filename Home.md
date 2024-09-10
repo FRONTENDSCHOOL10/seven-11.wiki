@@ -14,7 +14,7 @@ Welcome to the seven-11 wiki!
 <a href="https://www.notion.so/11-c90902793f374905b5bb8c2aaf8586e3">팀 노션</a>  |  <a href="">백로그</a>  |  <a href="">플로우 차트</a>
 
 
-<h2>seven-11란? </h2>
+<h2>작심 하루란? </h2>
 
 <br>
 
