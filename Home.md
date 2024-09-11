@@ -11,7 +11,7 @@ Welcome to the seven-11 wiki!
 
 <br>
 
-<a href="https://www.notion.so/11-c90902793f374905b5bb8c2aaf8586e3" target="_blank">팀 노션</a>  |  <a href="https://docs.google.com/spreadsheets/d/1S7plCxfsKLqv0Vp60sEM4C7HVV4pQbMK_PZ40dvOMEo/edit?gid=1803550630#gid=1803550630" target="_blank">백로그</a>  |  <a href="https://www.figma.com/board/OVlPa8R8exs9cmPOa1R0vO/11%EC%A1%B0---user-flow?node-id=10-1289&t=VuODWo4axiGFqKCD-1" target="_blank">플로우 차트</a>
+<a href="https://www.notion.so/11-c90902793f374905b5bb8c2aaf8586e3">팀 노션</a>  |  <a href="https://docs.google.com/spreadsheets/d/1S7plCxfsKLqv0Vp60sEM4C7HVV4pQbMK_PZ40dvOMEo/edit?gid=1803550630#gid=1803550630" >백로그</a>  |  <a href="https://www.figma.com/board/OVlPa8R8exs9cmPOa1R0vO/11%EC%A1%B0---user-flow?node-id=10-1289&t=VuODWo4axiGFqKCD-1">플로우 차트</a>
 
 
 <h2>작심 하루란? </h2>
