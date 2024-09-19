@@ -92,10 +92,10 @@ Welcome to the seven-11 wiki!
     <td align="center"><a href="https://github.com/vngkt3"><img src="https://avatars.githubusercontent.com/u/167840298?v=4" width="150px" /></a></td>
  
    <tr>
-    <td align="center">빈공간<br>빈공간</td>
-    <td align="center">빈공간<br>빈공간</td>
-    <td align="center">빈공간<br>빈공간</td>
-    <td align="center">빈공간<br>빈공간</td>
+    <td align="center">조장님<br>빈공간</td>
+    <td align="center">글쟁이<br>빈공간</td>
+    <td align="center">스크럼마스터<br>빈공간</td>
+    <td align="center">코드 리뷰러<br>빈공간</td>
   </tr>
   </tr>
 
