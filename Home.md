@@ -15,10 +15,16 @@ Welcome to the seven-11 wiki!
 
 
 <h2>작심 하루란? </h2>
-
+<blockquote>
+    작심하루는 내가 원하는 지역에서 빠르게 <strong>스터디원을 구하는 플랫폼입니다<strong/>
+</blockquote>
+<img src='https://github.com/user-attachments/assets/2f9accdb-ad9a-444b-b747-20127f63a959' width='300px'/>
 <br>
 
-세븐일레븐의 페이지로 이동하기...
+[세븐일레븐의 페이지로 이동하기...](https://jaksim-haru.netlify.app/)
+<br/>
+<br>
+<img src='https://github.com/user-attachments/assets/a077ccac-f527-43b5-893a-4fe2894e98bb' width='200px'/>
 
 <br>
 
@@ -91,10 +97,10 @@ Welcome to the seven-11 wiki!
     <td align="center"><a href="https://github.com/vngkt3"><img src="https://avatars.githubusercontent.com/u/167840298?v=4" width="150px" /></a></td>
  
    <tr>
-    <td align="center">조장님<br>빈공간</td>
-    <td align="center">글쟁이<br>빈공간</td>
-    <td align="center">스크럼마스터<br>빈공간</td>
-    <td align="center">코드 리뷰러<br>빈공간</td>
+    <td align="center">조장님<br>INFJ</td>
+    <td align="center">글쟁이<br>ENTJ</td>
+    <td align="center">스크럼마스터<br>ENTJ</td>
+    <td align="center">코드 리뷰러<br>ISTP</td>
   </tr>
   </tr>
 
